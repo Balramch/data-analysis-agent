@@ -1,0 +1,8 @@
+deepagents 
+langsmith
+dotenv 
+langchain-groq 
+langchain 
+python-dotenv 
+pandas 
+matplotlib

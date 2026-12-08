@@ -1,0 +1,50 @@
+Sales Data Analysis Report
+==========================
+
+**Dataset Overview**
+- Total rows (including header): 5
+- Data rows: 4
+- Columns: 4 (Date, Product, Units, Revenue)
+
+**Column Data Types**
+- Date: string (YYYY-MM-DD)
+- Product: string
+- Units: integer
+- Revenue: integer (currency units)
+
+**Missing Values**
+- No missing values detected in any column.
+
+**Duplicate Records**
+- No duplicate rows found.
+
+**Revenue Summary**
+- Total Revenue: $640
+
+**Product Performance**
+| Product   | Units Sold | Revenue |
+|-----------|------------|---------|
+| Widget A  | 17         | $425    |
+| Widget B  | 5          | $125    |
+| Widget C  | 3          | $90     |
+
+*Top‑selling product by units*: **Widget A** (17 units)
+
+**Revenue Trend Over Time**
+| Date       | Daily Revenue |
+|------------|---------------|
+| 2025‑08‑01 | $250 |
+| 2025‑08‑02 | $125 |
+| 2025‑08‑03 | $175 |
+| 2025‑08‑04 | $90 |
+
+The revenue peaked on the first day and shows a declining trend thereafter, with a slight rebound on 2025‑08‑03.
+
+**Business Insights & Recommendations**
+1. **Focus on Widget A** – It drives the majority of sales (66% of total revenue). Consider promotional activities or inventory planning to capitalize on its popularity.
+2. **Address Revenue Decline** – The downward trend suggests potential seasonality or demand drop. Investigate marketing spend, competitor actions, or stock availability for the later dates.
+3. **Expand Product Line** – With limited product variety, explore adding complementary items to boost average order value.
+4. **Data Enrichment** – Future datasets should capture additional dimensions (e.g., region, sales channel) to enable deeper segmentation analysis.
+5. **Automate Reporting** – Implement a pipeline that reads the raw CSV, performs these calculations, and updates the report automatically for ongoing monitoring.
+
+*Prepared by AI Data Analysis Agent*
